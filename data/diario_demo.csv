@@ -1,0 +1,13 @@
+id,fecha,referencia,concepto,clase,canal,cuenta,nombre,grupo,debe,haber
+1,2026-01-01,D001,Capital ficticio,apertura,Sin asignar,1100,Bancos / caja,Activo corriente,100000.0,0.0
+1,2026-01-01,D001,Capital ficticio,apertura,Sin asignar,3100,Capital aportado,Capital,0.0,100000.0
+2,2026-01-02,D002,Compra ficticia,operacion,Sin asignar,1300,Inventario,Activo corriente,30000.0,0.0
+2,2026-01-02,D002,Compra ficticia,operacion,Sin asignar,1400,IVA de compras (auxiliar),Activo corriente,4800.0,0.0
+2,2026-01-02,D002,Compra ficticia,operacion,Sin asignar,1100,Bancos / caja,Activo corriente,0.0,34800.0
+3,2026-01-05,D003,Venta ficticia,operacion,Web,1100,Bancos / caja,Activo corriente,20880.0,0.0
+3,2026-01-05,D003,Venta ficticia,operacion,Web,4100,Ventas netas,Ingreso,0.0,18000.0
+3,2026-01-05,D003,Venta ficticia,operacion,Web,2200,IVA de ventas (auxiliar),Pasivo corriente,0.0,2880.0
+3,2026-01-05,D003,Venta ficticia,operacion,Web,5100,Costo de ventas,Costo,10000.0,0.0
+3,2026-01-05,D003,Venta ficticia,operacion,Web,1300,Inventario,Activo corriente,0.0,10000.0
+4,2026-01-10,D004,Renta ficticia,operacion,Sin asignar,6100,Renta,Gasto operativo,4000.0,0.0
+4,2026-01-10,D004,Renta ficticia,operacion,Sin asignar,1100,Bancos / caja,Activo corriente,0.0,4000.0

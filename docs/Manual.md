@@ -1,0 +1,9 @@
+# Manual de usuario
+1. Ejecuta los comandos del README. Selecciona Demostración y revisa Inicio y Estados financieros.
+2. Para una venta o compra registra fecha, referencia única, importe neto, IVA y condición de crédito; para venta registra costo de mercancía. No incluye control de existencias por SKU: verifica el costo y existencia en proyecto 01.
+3. Para gastos, cobros, pagos, préstamos y apertura usa asiento manual. Ejemplos: gasto pagado cargo 6100 abono 1100; cobro cliente cargo 1100 abono 1200; pago proveedor cargo 2100 abono 1100; préstamo recibido cargo 1100 abono 2300 o 2500. Clasifica flujo según corresponda. Para apertura utiliza saldos conciliados y cuentas de balance, no cifras ficticias.
+4. Para corregir un asiento usa Reversión con referencia original y referencia nueva; después captura el asiento corregido. En Demostración puedes restablecer toda la base sin afectar Empresarial.
+5. En Presupuestos selecciona mes y guarda; volver a guardar el mismo mes lo reemplaza. En Contactos usa el mismo identificador para actualizar. El catálogo permite crear cuentas adicionales; no elimina ni reclasifica las existentes.
+6. Los modelos permiten cambiar importes y tasas. Guarda parámetros numéricos con nombre y recupéralos en el mismo módulo. Horizontes de selectores y tabla de canales no se guardan todavía.
+7. Datos y respaldos: exporta diario CSV y respaldo SQLite. Para importar, usa el esquema del diccionario y referencias nuevas. Haz respaldo previo. Para restaurar cierra el servidor, conserva copia del archivo actual y reemplaza únicamente `runtime/empresa.sqlite` o `runtime/demo.sqlite` según corresponda. No mezcles modos.
+8. No publiques la carpeta runtime ni exportaciones privadas. El programa es local y para un solo usuario; no compartir el puerto ni desplegar datos reales en servicios públicos. Los estados son auxiliares administrativos, no fiscales.
